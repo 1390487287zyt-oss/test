@@ -1,0 +1,17 @@
+"VertexLitGeneric"
+{
+	//Base settings
+	"$basetexture"	"models/weapons/psiops_Weapon_Base_2"
+	"$surfaceprop"	"Metal"
+	
+	"$selfillum" "1"
+    "$selfillummask" "models/weapons/psiops_Weapon_Base_2_selfillummask"
+
+	//Phong settings
+	"$phong" "1"
+	"$phongexponent" "15"
+	"$phongboost" ".5"
+	"$phongfresnelranges"	"[1 10 20]"
+	"$halflambert" "1"
+	"$basemapalphaphongmask" "1"								
+}

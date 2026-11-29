@@ -1,0 +1,8 @@
+ENT.Base 			= "npc_vj_paradeus_type3"
+ENT.Type 			= "ai"
+ENT.PrintName 		= "Paradeus sniper Type 3"
+ENT.Author 			= "DrVrej"
+ENT.Contact 		= "http://steamcommunity.com/groups/vrejgaming"
+ENT.Purpose 		= "Тестируем НПС..."
+ENT.Instructions 	= "Click on the spawnicon to spawn it."
+ENT.Category		= "[GF] Paradeus SNPCs by roge"

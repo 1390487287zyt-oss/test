@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/Small_first_aid_kit"
+	"$surfaceprop" "item"
+}

@@ -1,0 +1,6 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/Paradeus2/Paradeus2_tex"
+	"$halflambert" "1"
+	"$nocull" "1"
+}
