@@ -1,0 +1,6 @@
+UnlitGeneric
+{
+	$basetexture "vgui/entities/FB_Felaste_sheepylord_F"
+	$vertexalpha 1
+	$vertexcolor 1
+}

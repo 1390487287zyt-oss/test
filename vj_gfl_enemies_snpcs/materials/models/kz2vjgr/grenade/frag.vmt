@@ -1,0 +1,19 @@
+VertexLitGeneric
+{
+	"$basetexture"	"models\kz2vjgr\grenade\Frag"
+        "$bumpmap" "models\kz2vjgr\grenade\Frag_normal"	
+       
+        
+    // -- From here down is new stuff which will only be applied if $phong is set to 1 --
+	"$phong" "1"
+	"$phongexponent" "45"
+	"$phongboost"	"3"
+	"$phongfresnelranges"	"[.2 4 1]"
+
+	"360?$color2" "[ 0.4 0.4 0.4 ]"
+}
+
+
+       
+        
+

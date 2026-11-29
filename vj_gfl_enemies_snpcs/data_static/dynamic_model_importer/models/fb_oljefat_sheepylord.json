@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "kind": "dynamic_model_importer_manifest",
+  "generated_by": "MMD Character Importer Step 14",
+  "manifest_id": "fb_oljefat_sheepylord",
+  "addon_id": "fb_oljefat_sheepylord",
+  "author": "sheepylord",
+  "character_category": "girls_frontline_2",
+  "category_readable": "Girls' Frontline 2: Exilium",
+  "model_name": "FB_Oljefat",
+  "display_name": "FB Oljefat",
+  "paths": {
+    "model": "models/sheepylord/girls_frontline_2/FB_Oljefat.mdl",
+    "player_model": "models/sheepylord/girls_frontline_2/FB_Oljefat_pm.mdl",
+    "arms_model": "models/sheepylord/girls_frontline_2/FB_Oljefat_arms.mdl",
+    "friendly_icon": "materials/vgui/entities/FB_Oljefat_sheepylord_F.vtf",
+    "enemy_icon": "materials/vgui/entities/FB_Oljefat_sheepylord_E.vtf"
+  },
+  "npc_defaults": {
+    "relation": "friendly",
+    "health": 100,
+    "weapon": "weapon_smg1",
+    "friendly": {
+      "class": "npc_citizen",
+      "weapon": "weapon_smg1",
+      "keyvalues": {
+        "citizentype": "4"
+      }
+    },
+    "hostile": {
+      "class": "npc_combine_s",
+      "weapon": "weapon_ar2",
+      "keyvalues": {
+        "Numgrenades": "4"
+      }
+    },
+    "neutral": {
+      "class": "npc_citizen",
+      "weapon": "weapon_smg1",
+      "keyvalues": {
+        "citizentype": "4"
+      }
+    }
+  }
+}

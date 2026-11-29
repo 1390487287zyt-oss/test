@@ -1,0 +1,8 @@
+UnlitGeneric
+{
+	$basetexture "vgui/entities/gfl2_urnc_arges_enemy"
+
+	$vertexcolor 1
+	$vertexalpha 1
+	$nolod 1
+}

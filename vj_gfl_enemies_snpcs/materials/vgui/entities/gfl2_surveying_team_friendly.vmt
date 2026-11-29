@@ -1,0 +1,8 @@
+UnlitGeneric
+{
+	$basetexture "vgui/entities/gfl2_surveying_team_friendly"
+
+	$vertexcolor 1
+	$vertexalpha 1
+	$nolod 1
+}

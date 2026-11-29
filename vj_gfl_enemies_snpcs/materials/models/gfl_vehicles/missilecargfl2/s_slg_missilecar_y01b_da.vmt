@@ -1,0 +1,13 @@
+"VertexlitGeneric"
+{
+"$basetexture" "models\gfl_vehicles\missilecargfl2\s_slg_missilecar_y01b_da"
+"$bumpmap" "models\gfl_vehicles\missilecargfl2\bumpmap_alt"
+"$surfaceprop" "Glass"
+"$nocull" 1
+"$halflambert" 1
+"$translucent" 1
+"$phong" "0"
+"$phongexponent" "20"
+"$phongboost" "1"
+"$phongfresnelranges" "[.3 1 7]"
+}

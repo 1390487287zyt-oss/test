@@ -1,0 +1,7 @@
+"UnlitGeneric"
+{
+	"$basetexture" "vgui/entities/FB_Commander_DC_sheepylord_E"
+	"$nolod" 1
+	"$vertexalpha" 1
+	"$vertexcolor" 1
+}
