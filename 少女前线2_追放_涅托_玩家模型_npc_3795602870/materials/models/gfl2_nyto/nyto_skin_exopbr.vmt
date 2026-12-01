@@ -1,0 +1,13 @@
+screenspace_general_8tex
+{
+	$basetexture "models/gfl2_nyto/nyto_skin_d"
+	$texture1 "models/gfl2_nyto/nyto_skin_exopbr_arm"
+	$texture2 "models/gfl2_nyto/nyto_skin_n"
+	
+	$model 1
+	$cull 1
+	
+	Proxies {
+		ExoPBR {}
+	}
+}

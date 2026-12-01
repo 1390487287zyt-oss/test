@@ -1,0 +1,14 @@
+screenspace_general_8tex
+{
+	$basetexture "models/gfl2_nyto/nyto_eyes_d"
+	$texture1 "models/gfl2_shared/exopbr_arm"
+	$texture2 "models/gfl2_shared/normal"
+
+	$model 1
+	$cull 1
+	$alphablend 0
+	
+	Proxies {
+		ExoPBR {}
+	}
+}
