@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "kerosenn\apex_legends\npc\enemy\automaton\white_spectre_corporate_head\diffuse"
+	"$bumpmap" "kerosenn\apex_legends\npc\enemy\automaton\white_spectre_corporate_head\normal"
+}

@@ -1,0 +1,26 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models\gfl2_ultilifebosswoman\BinahCoat_rgb"
+    "$bumpmap" "models\gfl2_ultilifebosswoman\BinahCoat_n"
+   "$phongexponenttexture" "models\gfl2_ultilifebosswoman\BinahCoat_e"
+ //"$phongexponenttexture" "models\gfl2_ultilifebosswoman\phong_exp"
+ $lightwarptexture "models\gfl2_ultilifebosswoman\base"
+
+    "$phong" "1"
+    "$phongboost" "1"
+    "$phongalbedotint" "1"
+    "$phongalbedoboost" "10"                                //toy around with this
+    "$phongfresnelranges" "[.1 0 1]"
+
+    //rimlight doesn't properly show in hlmv, make sure you're changing these values in game
+    "$rimlight" "1"
+    "$rimlightexponent" "10"
+    "$rimmask" "1"
+    "$rimlightboost" "1"
+       
+    /////////////////
+    "$normalmapalphaenvmapmask" "1"                         //do not touch this
+    /////////////////
+
+
+}

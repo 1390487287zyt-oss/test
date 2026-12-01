@@ -1,0 +1,12 @@
+"VertexlitGeneric"
+{
+	$basetexture "Ultilife_Unit_sec\enforcer_male_upper_dao"
+	
+	$blendtintbybasealpha 0
+	$color2 "[.9 .9 .9]"
+	
+	$phong 1
+	$phongexponenttexture "Ultilife_Unit_sec\enforcer_upper_e"
+	$phongboost 8
+	$phongfresnelranges "[.05 .5 1]"
+}

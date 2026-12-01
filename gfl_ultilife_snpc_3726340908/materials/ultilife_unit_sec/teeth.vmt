@@ -1,0 +1,13 @@
+"VertexlitGeneric"
+{
+	$basetexture "ultilife_unit_sec/teeth_d"
+	$bumpmap "ultilife_unit_sec/teeth_n"
+	
+	$blendtintbybasealpha 1
+	$color2 "[.5 .5 .5]"
+	
+	$phong 1
+	$phongexponenttexture "ultilife_unit_sec/teeth_e"
+	$phongboost 3
+	$phongfresnelranges "[0.1 0.23 0.945]"
+}

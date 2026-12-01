@@ -1,0 +1,15 @@
+"EyeRefract"
+{
+	$iris "ultilife_unit_sec/eye_generic_d"
+	$corneatexture "ultilife_unit_sec/eye_generic_n"
+	$ambientoccltexture "ultilife_unit_sec/eye_generic_l_ao"
+	$envmap "engine/eye-reflection-cubemap-"
+	
+	$eyeballradius 0.46155
+	$corneabumpstrength 0.3
+	$glossiness 0.75
+	
+	$halflambert 1
+	$nodecal 1
+	$spheretexkillcombo 0
+}

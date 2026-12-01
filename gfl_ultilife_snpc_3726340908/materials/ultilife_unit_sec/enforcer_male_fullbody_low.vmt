@@ -1,0 +1,7 @@
+"VertexlitGeneric"
+{
+	$basetexture "Ultilife_Unit_sec\enforcer_male_fullbody_dao"
+	$blendtintbybasealpha 1
+	$color2 "[.5 .5 .5]"
+	$halflambert 1
+}

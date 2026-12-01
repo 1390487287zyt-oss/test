@@ -1,0 +1,10 @@
+"VertexlitGeneric"
+{
+	$basetexture "Ultilife_Unit_sec\helmet_d"
+	$bumpmap "Ultilife_Unit_sec\helmet_n"
+	
+	$phong 1
+	$phongexponenttexture "Ultilife_Unit_sec\helmet_e"
+	$phongboost 0.8
+	$phongfresnelranges "[0.87 0.9 1]"
+}

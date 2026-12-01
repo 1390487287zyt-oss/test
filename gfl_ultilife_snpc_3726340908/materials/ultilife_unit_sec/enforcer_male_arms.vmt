@@ -1,0 +1,13 @@
+"VertexlitGeneric"
+{
+	$basetexture "Ultilife_Unit_sec\enforcer_male_arms_dao"
+	$bumpmap "Ultilife_Unit_sec\enforcer_male_arms_ns"
+	
+	$blendtintbybasealpha 0
+	$color2 "[.9 .9 .9]"
+	
+	$phong 1
+	$phongexponenttexture "Ultilife_Unit_sec\enforcer_male_arms_e"
+	$phongboost 10
+	$phongfresnelranges "[.05 .0 1]"
+}

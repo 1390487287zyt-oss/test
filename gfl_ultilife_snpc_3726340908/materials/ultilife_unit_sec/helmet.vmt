@@ -1,0 +1,14 @@
+"VertexlitGeneric"
+{
+	$basetexture "ultilife_unit_sec/helmet_d"
+	$bumpmap "ultilife_unit_sec/helmet_n"
+	
+	$envmap env_cubemap
+	$normalmapalphaenvmapmask 1
+	$envmaptint "[.9 .9 .9]"
+	
+	$phong 1
+	$phongexponenttexture "ultilife_unit_sec/helmet_e"
+	$phongboost 1.1
+	$phongfresnelranges "[0.87 0.9 1]"
+}

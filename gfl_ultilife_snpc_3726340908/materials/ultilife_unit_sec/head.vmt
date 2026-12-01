@@ -1,0 +1,15 @@
+"VertexlitGeneric"
+{
+	$basetexture "ultilife_unit_sec/head_d"
+	$bumpmap "ultilife_unit_sec/head_n"
+	
+	$blendtintbybasealpha 1
+	$color2 "[.5 .5 .5]"
+	
+	$phong 1
+	$phongexponent 4
+	$phongboost 2.5
+	$phongfresnelranges "[0.1 0.23 0.945]"
+	
+	$lightwarptexture "models/chell/skin_warp"
+}

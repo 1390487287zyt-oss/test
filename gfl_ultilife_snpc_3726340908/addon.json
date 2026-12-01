@@ -1,0 +1,12 @@
+{
+  "title": "GFL┃Ultilife┃SNPC",
+  "type": "npc",
+  "tags": [
+    "roleplay",
+    "fun",
+    "realism"
+  ],
+  "ignore": [
+    "*.WAV"
+  ]
+}
