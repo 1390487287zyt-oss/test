@@ -1,0 +1,37 @@
+VertexLitGeneric
+{
+	"$basetexture"	"models\comrade\weapons\FEAR\laser\laser"	
+  	"$bumpmap" "models\comrade\weapons\FEAR\laser\laser_n"
+
+
+
+"$reflectivity" "[.5 .5 .5]"
+
+"$ssbump" "1"
+"$parallaxmapscale" "1" 
+
+"$rimlightboost" ".5"
+"$rimmask" "1"
+"$rimlight" "1"
+"$rimlightexponent" "3"
+
+
+	"$halflambert" "0"
+
+	"$selfillum" "1"
+"$selfillumtint" "[9 9 9]"
+
+
+	"$selfillummask" "models\comrade\weapons\FEAR\laser\laser_g"
+
+	"$phong" "1"
+	"$phongboost"   "0"
+	"$phongfresnelranges" "[0.2 .5 1]"
+
+	"$phongalbedotint" "1"
+
+
+	"$normalmapalphaenvmapmask" "1"
+	"$nocull"	"1"
+
+}

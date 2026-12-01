@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/comrade/weapons/fear/grenades/grenades3"
+	"$bumpmap" "models/comrade/weapons/fear/grenades/grenades3_local"
+	
+	"$phong" "1"
+	"$phongboost" "1"
+	"$phongexponent" "8"
+	"$phongfresnelranges" "[1 1 2]"
+}

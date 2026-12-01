@@ -1,0 +1,31 @@
+//DON'T COME HERE TO FUCK UP, USE THE CUSTOM TEXTURES, LEAVE ME ALONE!!
+
+"VertexLitGeneric"
+{
+	"$baseTexture" 	"Models/Combine_soldier/combine_shotgun_elite"
+	"$selfillum" "1"
+//	"$bumpmap" "models/shadertest/shader2_normal"
+	"$bumpmap" 	"Models/Combine_soldier/combine_shotgun_elite_normal"
+	"$normalmapalphaenvmapmask" 1
+	"$envmap" "Env_cubemap"
+	"$envmaptint" "[.75 .75 .75]"
+	"Proxies"
+	{
+//		"Sine"
+//		{
+//			"resultVar" "$selfIllumTint"
+//			"sinemin" 0.20
+//			"sinemax" 1.00
+//			"sineperiod" 0.75
+//		}
+
+		"GaussianNoise"
+		{
+			"minVal" 0.70
+			"maxVal" 1.00	
+ 			"mean" .95
+			"halfwidth" .8
+			"resultVar" "$selfIllumTint"
+		}
+	}
+}

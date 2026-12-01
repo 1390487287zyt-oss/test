@@ -1,0 +1,35 @@
+VertexLitGeneric
+{
+	"$basetexture"	"models\comrade\FEAR\turret"	
+  	"$bumpmap" "models\comrade\FEAR\turret_n"
+
+
+"$reflectivity" "[.5 .5 .5]"
+
+	"$nocull"	"1"
+"$ssbump" "1"
+"$parallaxmapscale" "1" 
+
+"$rimlightboost" ".5"
+"$rimmask" "1"
+"$rimlight" "1"
+"$rimlightexponent" "3"
+
+
+	"$halflambert" "0"
+"$selfillum" "1"
+"$selfillumtint" "[3 3 3]"
+
+
+	"$selfillummask" "models/comrade/fear/turret_g"
+
+	"$phong" "1"
+            "$phongexponenttexture" "models/comrade/fear/turret_spec"
+	"$phongexponent" "10"
+	"$phongboost"	"10"
+"$BasemapLuminancePhongMask" "1"
+"$PhongAlbedoTint" "1"
+	"$phongfresnelranges"	"[0.01 0.5 1]"
+
+
+}

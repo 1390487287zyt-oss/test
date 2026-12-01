@@ -1,0 +1,8 @@
+game.AddParticles( "particles/weapon_magnum.pcf" )
+game.AddParticles( "particles/weapon_glock.pcf" )
+game.AddParticles( "particles/weapon_mp5.pcf" )
+game.AddParticles( "particles/weapon_shotgun.pcf" )
+game.AddParticles( "particles/weapon_rpg.pcf" )
+game.AddParticles( "particles/env_smoke.pcf" )
+game.AddParticles( "particles/grenade_mp5.pcf" )
+game.AddParticles( "particles/impacts_fx.pcf" )

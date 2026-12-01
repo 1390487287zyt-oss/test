@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\tro\gear/hockey"
+	"$bumpmap" "models\tro\gear/hockey_normal"
+}

@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+    $basetexture "models\tactical_nbc\1006"
+    $bumpmap "models\tactical_nbc\1006_normal"
+}

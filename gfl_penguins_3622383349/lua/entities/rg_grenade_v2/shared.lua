@@ -1,0 +1,6 @@
+ENT.Type			= "anim"
+ENT.PrintName		= "K3-BT Grenade Launcher"
+ENT.Author			= "Comrade Communist"
+ENT.Contact			= ""
+ENT.Purpose			= ""
+ENT.Instructions	= ""

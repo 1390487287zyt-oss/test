@@ -1,0 +1,13 @@
+VertexLitGeneric
+{
+	"$basetexture"	"models\fear3\phasecomm\commanderbody_d"	
+  	"$bumpmap" "models\fear3\phasecomm\commanderbody_n"
+
+	"$phong" "1"
+	"$phongboost"   "10"
+	"$phongfresnelranges" "[0.1 .5 1]"
+	"$phongexponent" 25
+
+	"$model" "1"
+	"$normalmapalphaenvmapmask" "1"
+}

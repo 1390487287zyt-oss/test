@@ -1,0 +1,27 @@
+VertexLitGeneric
+{
+	"$basetexture"	"models\comrade\FEAR\night_3"	
+  	"$bumpmap" "models\comrade\FEAR\night_3_n"
+
+
+
+
+	"$nocull"	"1"
+
+	"$halflambert" "1"
+"$selfillum" "1"
+"$selfillumtint" "[3 3 3]"
+
+
+	"$selfillummask" "models/comrade/fear/night_2_g"
+
+	"$phong" "1"
+            "$phongexponenttexture" "models/comrade/fear/night_3_s"
+	"$phongexponent" "10"
+	"$phongboost"	"1"
+"$BasemapLuminancePhongMask" "1"
+"$PhongAlbedoTint" "1"
+	"$phongfresnelranges"	"[0.01 0.5 1]"
+
+
+}

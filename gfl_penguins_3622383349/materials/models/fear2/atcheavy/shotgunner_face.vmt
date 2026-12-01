@@ -1,0 +1,14 @@
+VertexLitGeneric
+{
+	"$basetexture"	"models\FEAR2\ATCHeavy\shotgunner_face"	
+  	"$bumpmap" "models\FEAR2\ATCHeavy\shotgunner_face_n"
+
+	"$phong" "1"
+	"$phongboost"   "10"
+	"$phongfresnelranges" "[0.1 .5 1]"
+	"$phongexponent" 25
+	"$phongalbedotint" "1"
+
+	"$model" "1"
+	"$normalmapalphaenvmapmask" "1"
+}

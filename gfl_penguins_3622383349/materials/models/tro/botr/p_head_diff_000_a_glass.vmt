@@ -1,0 +1,43 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\TRO/botr/p_head_diff_000_a"
+    "$phongexponenttexture" "models\TRO/botr\Goggles_Glass_e"
+
+    /////////////////
+
+    "$color2" "[255 0.5  0.5]"                                     //do not touch this   
+    "$nocull" "1" 	//do not touch this
+	"$selfillum" "1"
+    /////////////////
+
+    "$phong" "1"
+    "$phongboost" "1"
+    "$phongalbedotint" "1"
+    "$phongalbedoboost" "10"                                //toy around with this
+    "$phongfresnelranges" "[1 0.1 0]"
+
+    //rimlight doesn't properly show in hlmv, make sure you're changing these values in game
+    "$rimlight" "1"
+    "$rimlightexponent" "100"
+    "$rimmask" "1"
+    "$rimlightboost" "1"
+       
+    /////////////////
+    "$normalmapalphaenvmapmask" "1"                         //do not touch this
+    /////////////////
+
+    "$envmap" "models\TRO/botr\specularity_100"
+    "$envmaptint" "[0.255 0.506 0]"              
+
+    //remove this if not using MWB
+    "Proxies"
+    {
+        "MwEnvMapTint"
+        {
+            "min" "0"
+            "max" "1"
+            "envmap" "models\TRO/botr\specularity_100"
+            "color" "[0.675 0.506 0]"
+        }
+    }
+}

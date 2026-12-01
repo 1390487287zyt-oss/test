@@ -1,0 +1,19 @@
+Refract
+{
+$MIRRORABOUTVIEWPORTEDGES 1
+"!360?$NOVIEWPORTFIXUP" 1
+$model 1
+$normalmap "vgui\HUD\ves\scope_dudv_ul"
+$bluramount 1
+$scale "[1 1]"
+
+
+$bumpframe 0
+$translucent 1
+$ignorez 1
+$forcerefract 1
+$nofog 1
+$refracttinttexture "vgui\HUD\ves\assassins"
+
+
+}

@@ -1,0 +1,21 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/comrade/weapons/FEAR/shield/shield"
+        "$bumpmap" "models/comrade/weapons/FEAR/shield/shield_n"
+	"$halflambert" "0"
+
+
+
+	"$phong" "1"
+	"$phongexponent" 1
+//	"$phongexponenttexture" "models/comrade/weapons/FEAR/shield/shield_spec"
+	"$phongboost"	"0"
+	"$phongfresnelranges"	"[0.01 0.5 1]"
+	"$phongalbedotint" "1"
+	"$model" "1"
+
+	"$normalmapalphaenvmapmask" "1"
+	"$nocull"	"1"
+
+	"$selfillummask" "models/comrade/weapons/FEAR/shield/shield_g"
+}

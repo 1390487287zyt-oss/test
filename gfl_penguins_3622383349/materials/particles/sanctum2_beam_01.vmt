@@ -1,0 +1,10 @@
+"SpriteCard"
+{
+	"$basetexture" "particle/sanctum2_beam_01"
+	"$additive" "1"
+	"$nocull" 1
+	"$vertexalpha" "1"
+	$vertexcolor 1
+	$splinetype 1
+	$depthblend 0
+}

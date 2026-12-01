@@ -1,0 +1,35 @@
+VertexLitGeneric
+{
+	"$basetexture"	"models\weapons\FEAR\neil\neil"	
+  	"$bumpmap" "models\weapons\FEAR\neil\neil_n"
+
+
+
+	"$selfillum" "1"
+"$selfillumtint" "[9 9 9]"
+
+
+	"$selfillummask" "models\weapons\FEAR\neil\neil_g"
+
+	"$phong" "1"
+	"$phongboost"   "10"
+	"$phongfresnelranges" "[0.2 .5 1]"
+
+	"$phongalbedotint" "1"
+	"$model" "1"
+
+	"$normalmapalphaenvmapmask" "1"
+	"$nocull"	"1"
+
+
+  "Proxies"
+{
+     "AnimatedTexture"
+{
+        "animatedtexturevar" "$basetexture"
+        "animatedtextureframenumvar" "$frame"
+        "animatedtextureframerate" "2"
+}
+
+  }
+}

@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models\tro\boelite/holster"
+	"$bumpmap" "models\tro\boelite/holster_n"
+}

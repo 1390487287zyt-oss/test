@@ -1,0 +1,6 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/terminator/spidertank/e_st_d"
+        "$bumpmap" "models/terminator/spidertank/e_st_n"
+	"$surfaceprop" "SolidMetal"
+}

@@ -1,0 +1,15 @@
+VertexLitGeneric
+{
+	"$basetexture"	"models\FEAR2\ATCHeavy\pins_straps"	
+  	"$bumpmap" "models\FEAR2\ATCHeavy\pins_straps_n"
+
+	"$phong" "1"
+	"$phongboost"   "10"
+	"$phongfresnelranges" "[0.1 .5 1]"
+	"$phongexponent" 25
+	"$phongalbedotint" "1"
+
+	"$model" "1"
+	"$nocull"	"1"
+	"$alphatest" 1
+}

@@ -1,0 +1,19 @@
+VertexLitGeneric
+{
+	"$basetexture"	"models\fear3\replica\replica_head_blue"
+  	"$bumpmap"	"models\fear3\replica\replica_head_blue_n"
+
+	"$model" 1
+	"$halflambert" 1
+
+	"$phong" "1"
+	"$phongboost"   "10"
+	"$phongfresnelranges" "[0.1 .5 1]"
+	"$phongexponent" 30
+	"$phongalbedotint" "1"
+
+	"$selfillum" 1
+	"$selfillummask" "models/fear3/replica/replica_head_blue_g"
+
+	$nocull 1
+}

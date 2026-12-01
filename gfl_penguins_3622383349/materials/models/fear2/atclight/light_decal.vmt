@@ -1,0 +1,12 @@
+VertexLitGeneric
+{
+	"$basetexture"	"models\fear2\atclight\light_decal"	
+	
+	"$model" "1"
+	"$halflambert" 1
+
+	$detail "models/fear2/atclight/light_decal_glow"
+	$detailscale 1
+	$detailblendfactor 1
+	$detailblendmode 5
+}

@@ -1,0 +1,16 @@
+"UnlitGeneric"
+{
+	"$baseTexture" "models/comrade/weapons/fear/tesla/p1"
+	"$additive" 1
+	"$halflambert" 1
+	"$nocull"	"1"
+	"Proxies"
+	{
+		"AnimatedTexture"
+		{
+			"animatedTextureVar" "$basetexture"
+			"animatedTextureFrameNumVar" "$frame"
+			"animatedTextureFrameRate" "15"
+		}
+	}
+}

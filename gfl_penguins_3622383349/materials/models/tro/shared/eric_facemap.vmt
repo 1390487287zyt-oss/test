@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models\tro/shared/eric_facemap"
+	"$halflambert" 1
+}

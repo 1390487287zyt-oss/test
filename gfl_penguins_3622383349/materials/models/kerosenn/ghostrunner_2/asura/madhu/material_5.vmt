@@ -1,0 +1,32 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/kerosenn/ghostrunner_2/asura/madhu/M_Boss_Dismantler_Small_Kitbash_Robe_masked"
+    "$bumpmap" "models/kerosenn/ghostrunner_2/asura/madhu/M_Boss_Dismantler_Small_Kitbash_Robe_n"
+    "$phongexponenttexture" "models/kerosenn/ghostrunner_2/asura/madhu/M_Boss_Dismantler_Small_Kitbash_Robe_e"
+
+    /////////////////
+    "$color2" "[1 1 1]"                                     //do not touch this
+    "$blendtintbybasealpha" "0"                             //do not touch this
+    /////////////////
+	
+	"$alphatest" "1"
+
+    "$phong" "1"
+    "$phongboost" "1"
+    "$phongalbedotint" "1"
+    "$phongalbedoboost" "12.5"                                //toy around with this
+    "$phongfresnelranges" "[1 0.1 0]"
+
+    //rimlight doesn't properly show in hlmv, make sure you're changing these values in game
+    "$rimlight" "1"
+    "$rimlightexponent" "100"
+    "$rimmask" "1"
+    "$rimlightboost" "1"
+       
+    /////////////////
+    "$normalmapalphaenvmapmask" "1"                         //do not touch this
+    /////////////////
+
+    "$envmap" "env_cubemap"
+    "$envmaptint" "[0.298 0.298 0.298]"                 
+}

@@ -1,0 +1,26 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models\tro\boer/tro_armor_pads"
+	"$bumpmap" "models\tro\boer/tro_armor_pads_n"
+$nocull 1
+$model 1	
+"$blendTintByBaseAlpha"	"1"
+"$PhongDisableHalfLambert" "1"
+
+
+	//TRANSPARENCY AND AO:
+
+
+	$lightwarptexture "models\tro\shared/lightwarp_soft"
+
+
+	"$rimlight" "1"
+	"$rimlightboost" "0.35"
+
+	//IMPORTANT:
+
+	"$phong" "1"						
+	"$phongboost"	"0.55" 		
+	"$phongexponenttexture" "models\tro\shared/phongwarp_sheen" 
+
+}

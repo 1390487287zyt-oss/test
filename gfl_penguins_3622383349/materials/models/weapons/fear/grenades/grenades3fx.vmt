@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models/weapons/fear/grenades/grenades3fx"
+	"$additive" 1
+	"$selfillum" 1
+}

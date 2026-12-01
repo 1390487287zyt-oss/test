@@ -1,0 +1,15 @@
+VertexLitGeneric
+{
+	"$basetexture"	"models\FEAR2\ATCLight\ATClight_torso"	
+  	"$bumpmap" "models\FEAR2\ATCLight\ATClight_torso_n"
+
+	"$phong" "1"
+	"$phongboost"   "10"
+	"$phongfresnelranges" "[0.2 .5 1]"
+	"$phongexponent" 30
+	"$phongalbedotint" "1"
+
+	"$model" "1"
+	"$normalmapalphaenvmapmask" "1"
+	"$nocull"	"1"
+}

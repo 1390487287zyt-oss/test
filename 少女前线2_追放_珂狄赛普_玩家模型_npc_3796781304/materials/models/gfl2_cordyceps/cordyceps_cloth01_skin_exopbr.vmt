@@ -1,0 +1,13 @@
+screenspace_general_8tex
+{
+	$basetexture "models/gfl2_cordyceps/cordyceps_cloth01_exopbr_d"
+	$texture1 "models/gfl2_cordyceps/cordyceps_cloth01_exopbr_arm"
+	$texture2 "models/gfl2_cordyceps/cordyceps_cloth01_n"
+	
+	$model 1
+	$cull 1
+	
+	Proxies {
+		ExoPBR {}
+	}
+}

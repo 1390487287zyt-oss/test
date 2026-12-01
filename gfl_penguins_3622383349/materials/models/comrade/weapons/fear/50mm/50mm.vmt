@@ -1,0 +1,22 @@
+VertexLitGeneric
+{
+	"$basetexture"	"models\comrade\weapons\FEAR\50mm\50mm"	
+  	"$bumpmap" "models\comrade\weapons\FEAR\50mm\50mm_n"
+
+
+
+
+"$reflectivity" "[.5 .5 .5]"
+
+"$ssbump" "1"
+"$parallaxmapscale" "1" 
+
+"$rimlightboost" ".5"
+"$rimmask" "1"
+"$rimlight" "1"
+"$rimlightexponent" "3"
+
+
+	"$halflambert" "0"
+
+}

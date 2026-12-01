@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+    $basetexture "models\tactical_nbc\1005"
+    $bumpmap "models\tactical_nbc\1005_normal"
+    $phong 1
+    $phongboost 0.1
+    $phongfresnelranges "[1 8.8 8]"
+}

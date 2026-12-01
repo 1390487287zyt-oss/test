@@ -1,0 +1,16 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/Fear3/Weapons/SMG"
+	"$bumpmap"     "models/Fear3/Weapons/SMG_n"
+
+	"$halflambert" 1
+
+	"$phong" "1"
+	"$phongexponent" 50
+	"$phongboost"	"5"
+	"$phongfresnelranges"	"[0.01 0.5 1]"
+
+	"$rimlight" "1"
+	"$rimlightexponent" "15"	
+	"$rimlightboost" ".5"	
+}

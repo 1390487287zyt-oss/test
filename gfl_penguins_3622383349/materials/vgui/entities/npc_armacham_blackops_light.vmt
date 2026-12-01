@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "vgui/entities/npc_armacham_blackops_light"
+	"$nolod" 1
+	"$vertexalpha" 1
+	"$vertexcolor" 1
+}

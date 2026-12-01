@@ -1,0 +1,13 @@
+VertexLitGeneric
+{
+	$basetexture "models/gfl2_isomer/isomer_cloth01_d"
+	$bumpmap "models/gfl2_isomer/isomer_cloth01_n"
+
+	$nocull 1
+
+	$phong 1
+	$phongexponenttexture "models/gfl2_isomer/isomer_cloth01_e"
+	$phongfresnelranges "[1 2 3]"
+	$halflambert 1
+	$phongalbedotint 1
+}

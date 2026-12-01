@@ -1,0 +1,9 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/effects/vol_light001"
+         $translucent 1
+        "$nocull" "1"	
+	"$additive" "1"
+        "$model" "1"
+	"$no_fullbright" 1
+}

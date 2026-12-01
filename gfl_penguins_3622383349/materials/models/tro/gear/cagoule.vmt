@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$phong" "1"
+	"$basetexture" "models/tro\gear/cagoule"
+	"$bumpmap" "models/tro\gear/cagoule_normal"
+}

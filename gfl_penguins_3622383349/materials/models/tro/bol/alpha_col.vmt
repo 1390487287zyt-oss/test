@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models\TRO/bol/alpha_col"				
+
+	"$halflambert" "1"
+	"$translucent" "1"
+	"$nocull" "1"	

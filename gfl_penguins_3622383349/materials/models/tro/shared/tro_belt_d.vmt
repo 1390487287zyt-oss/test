@@ -1,0 +1,7 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/tro/shared/tro_belt_d"
+$nocull 1
+
+
+}

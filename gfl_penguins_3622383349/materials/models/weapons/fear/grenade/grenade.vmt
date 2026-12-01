@@ -1,0 +1,16 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/weapons/fear/grenade/grenade"
+	"$bumpmap" "models/weapons/fear/grenade/grenade_n"
+	
+	"$selfillum" "1"
+"$selfillumtint" "[9 9 9]"
+
+
+	"$selfillummask" "models/weapons/fear/grenade/grenade_g"
+
+	"$phong" "1"
+	"$phongboost" "1"
+	"$phongexponent" "8"
+	"$phongfresnelranges" "[1 1 2]"
+}

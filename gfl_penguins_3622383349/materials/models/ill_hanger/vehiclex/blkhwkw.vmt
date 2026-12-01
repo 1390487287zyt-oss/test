@@ -1,0 +1,14 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models/ill_hanger/vehicles/blkhwkw"
+	"$translucent" 1
+	"$bumpmap" "models/ill_hanger/vehicles/blkhwkw_n"
+ 	"$detail" "FF_Detail/metal_detail24"
+	"$surfaceprop" "metal"
+	"$detailscale" 9
+
+	"$phong"								"1"
+	"$phongboost"						"0.5"
+	"$phongfresnelranges"		"[ 0.5 0.5 0.5 ]"
+	"$phongalbedotint"				"1"
+}

@@ -1,0 +1,20 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/tro\gear/tro_boots"
+	"$bumpmap" "models/tro\gear/tro_boots_n"
+	
+$nocull 1
+$model 1	
+"$blendTintByBaseAlpha"	"1"
+"$PhongDisableHalfLambert" "1"
+
+
+	//TRANSPARENCY AND AO:
+	"$color2" "[0.45 0.45 0.45]"
+
+
+	"$phong" "1"						
+	"$phongboost"	"0.55" 		
+	"$phongexponenttexture" "models\tro\shared/phongwarp_sheen" 
+
+}

@@ -1,0 +1,5 @@
+UnlitGeneric
+{
+$basetexture "vgui\HUD\ves\black"
+$translucent 1
+}

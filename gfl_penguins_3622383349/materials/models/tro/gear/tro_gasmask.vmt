@@ -1,0 +1,15 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models\tro\gear/tro_gasmask"
+	"$bumpmap" "models\tro/gear/tro_gasmask_n"
+	"$nocull" 0
+$phong "1"
+$phongexponent "5"
+$phongboost "0.7"
+$phongfresnelranges  "[1 1 30]"
+$phongalbedotint "1"
+
+$rimlight "1"
+$rimlightexponent "7"
+$rimlightboost "1"
+}

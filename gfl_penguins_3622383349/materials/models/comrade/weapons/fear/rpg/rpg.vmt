@@ -1,0 +1,39 @@
+VertexLitGeneric
+{
+	"$basetexture"	"models\comrade\weapons\FEAR\rpg\rpg"	
+  	"$bumpmap" "models\comrade\weapons\FEAR\rpg\rpg_n"
+
+
+
+"$reflectivity" "[.5 .5 .5]"
+
+"$ssbump" "1"
+"$parallaxmapscale" "1" 
+
+"$rimlightboost" ".5"
+"$rimmask" "1"
+"$rimlight" "1"
+"$rimlightexponent" "3"
+
+
+	"$halflambert" "0"
+
+	"$selfillum" "1"
+"$selfillumtint" "[9 9 9]"
+
+
+	"$selfillummask" "models\comrade\weapons\FEAR\rpg\rpg_g"
+
+	"$phong" "1"
+	"$phongexponent" 0
+	"$phongboost" "0"
+	"$phongfresnelranges" "[0.2 .5 1]"
+"$PhongAlbedoTint" "1"
+"$phongexponenttexture" "models\comrade\weapons\FEAR\rpg\rpg_g"
+
+
+
+	"$normalmapalphaenvmapmask" "1"
+
+
+}

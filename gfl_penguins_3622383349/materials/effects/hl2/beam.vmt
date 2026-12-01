@@ -1,0 +1,8 @@
+"UnlitGeneric"
+{
+	"$basetexture" "effects/hl2/beam"
+	"$vertexalpha" 1
+	"$vertexcolor" 1
+	"$additive" 1
+	"$translucent" 1
+}

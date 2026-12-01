@@ -1,0 +1,13 @@
+{
+  "title": "少女前线2：追放 - 珂狄赛普 - 玩家模型 & NPC",
+  "type": "model",
+  "tags": [
+    "fun",
+    "roleplay",
+    "cartoon"
+  ],
+  "ignore": [
+    ".gitattributes",
+    "enhanced_playermodel_selector*.jpg"
+  ]
+}

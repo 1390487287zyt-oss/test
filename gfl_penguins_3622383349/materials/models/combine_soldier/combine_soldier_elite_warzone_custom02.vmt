@@ -1,0 +1,41 @@
+
+//
+//REMPLACE WITH THE TEXTURE U WANT, U ARE FREE TO MOD THIS AT ALL
+//
+
+"Refract"
+{
+//	"$baseTexture" 	"Models/Combine_soldier/Combine_elite"
+ 	"$model" 1
+ 	"$refractamount" ".25"
+//	"$REFRACTTINT" "{230 240 250}"
+//	"$refracttinttexture" "Models/Combine_soldier/Combine_elite"
+	"$forcerefract" 1
+ 	"$bluramount" "1"
+	"$scale" "[1 1]"
+// 	"$dudvmap" "models/shadertest/shader3_dudv"
+	"$normalmap" "models/combine_soldier/combine_elite_normal"
+	"$envmap" "env_cubemap"
+//	"$envmaptint" "[.3 .4 .4]"
+	"Proxies"
+	{
+
+		"Sine"
+		{
+			"sineperiod"	2
+			"sinemin"	"-5"
+			"sinemax"	"5"
+			"resultVar"	"$refractamount"
+		}
+
+		"Sine"
+		{
+			"sineperiod"	.5
+			"sinemin"	"0"
+			"sinemax"	"10"
+			"resultVar"	"$bluramount"
+		}
+
+	}
+
+}
