@@ -1,0 +1,26 @@
+"VertexLitGeneric"
+{
+	$baseTexture "models/tfa_cso2/w/w_eq_defuser/w_eq_defuser"
+		$bumpmap "models/tfa_cso2/w/w_eq_defuser/w_eq_defuser_normal"
+	$envmap		"env_cubemap"
+	$envmaptint		"[ 1.000000 1.000000 1.000000 ]"
+	$phongfresnelranges "[0.15 0.5 1.0]"
+	$envmapfresnel "0.5"	$phongexponent	6.000000
+	$phongboost		1.200000
+	$phong		1
+	$bumpscale		1.000000
+
+
+	$normalmapalphaenvmapmask 1
+	$specularmask "255"
+		$diffusecontrast  0.25
+	
+		   
+	Proxies
+	{
+		cso2_blink
+		{
+		}
+	}
+	$usecharacterfog	1
+}

@@ -1,0 +1,5 @@
+VertexLitGeneric
+{
+	$basetexture "models/playermodels/ney/myrkamyr/delta/Sword_D"
+	$bumpmap "models/playermodels/ney/myrkamyr/delta/normal"
+}	

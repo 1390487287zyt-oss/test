@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/garou/hair"
+"$lightwarptexture" "models\garou\toon"
+}

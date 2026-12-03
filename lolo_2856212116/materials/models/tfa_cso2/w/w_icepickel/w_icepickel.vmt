@@ -1,0 +1,25 @@
+"VertexLitGeneric"
+{
+	$basetexture	"models/tfa_cso2/w/w_icepickel/w_icepickel"
+
+	$bumpmap "models/tfa_cso2/w/w_pickax/w_pickax_normal"
+	$envmap "env_cubemap"
+		$normalmapalphaenvmapmask 1
+	$envmaptint		"[ 1.000000 1.000000 1.000000 ]"
+	$phongfresnelranges "[0.15 0.5 1.0]"
+	$envmapfresnel "0.5"		
+
+		$surfaceprop metal
+
+		//$phong 		 1   // [빛에 의한 실시간 빛 반사]
+		$phongexponent 	12   // [퐁의 양?]
+	$phongboost		   36   // [명도효과]
+		  $UseModelLight   1		  
+	Proxies
+	{
+		cso2_blink
+		{
+		}
+	}
+	$usecharacterfog	1
+}

@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/crabe/crabe_eyes"
+"$lightwarptexture" "models\crabe\toon"
+}

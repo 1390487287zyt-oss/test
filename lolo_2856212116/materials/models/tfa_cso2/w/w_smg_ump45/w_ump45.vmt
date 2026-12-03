@@ -1,0 +1,16 @@
+"VertexLitGeneric"
+
+{
+	$basetexture	"models/tfa_cso2/w/w_smg_ump45/w_ump45"
+	$bumpmap "models/tfa_cso2/w/w_smg_ump45/w_ump45_normal"
+
+	$phong "1"
+	$phongboost "24"
+	$phongexponent "16"
+	$phongfresnelranges "[0.1 0.15 1.0]"
+
+	$envmap "env_cubemap"
+	$envmaptint "[0.3 0.3 0.3]"
+	$normalmapalphaenvmapmask "1"
+	$envmapfresnel "0.4"
+}

@@ -1,0 +1,40 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "bocw_pap2"
+	"$surfaceprop" "Metal"
+	$color2 "[0.8 0.35 0.5]"
+
+	
+	$selfillum 1
+	$selfillumtint "[1.7 1.7 1.7]"
+	$selfillummask "bocw_pap2"
+
+	$phong 1	
+	$phongboost 15
+	$phongfresnelranges "[0.25 0.25 0.25]"
+	$basemapluminancephongmask 1
+
+	$envmap "env_cubemap"
+	$envmaptint "[0.2 0.2 0.2]"
+	$normalmapalphaenvmapmask 1
+	$envmapfresnel 1
+
+	$halflambert 1
+	$rimlight 1
+	$rimlightexponent 1
+	$rimlightboost 0.25
+
+	"Proxies"
+	{
+
+	"TextureScroll"
+		{
+		"texturescrollvar" "$baseTextureTransform"
+		"texturescrollrate" 0.02
+		"texturescrollangle" 360
+		}
+	}
+
+}
+
+

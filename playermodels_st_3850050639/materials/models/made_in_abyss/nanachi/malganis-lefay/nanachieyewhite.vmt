@@ -1,0 +1,23 @@
+EyeRefract
+{
+	$iris "models\kapuyas\made_in_abyss\nanachi\malganis-lefay\NanachiEyeWhite"
+	$AmbientOcclTexture 	"models\kapuyas\made_in_abyss\shared\eye_ext"
+	$envmap 	"engine/eye-reflection-cubemap-"	
+	$corneatexture 	"models\kapuyas\made_in_abyss\shared\iris_nrm"	
+	$lightwarptexture "models\kapuyas\made_in_abyss\shared\kap_ani_lightwarp_eye25"
+	
+	$EyeballRadius		"0.5"
+	$AmbientOcclColor		"[0.25 0.25 0.25]"
+	$Dilation			"0.5"
+	$ParallaxStrength		"0.25"
+	$CorneaBumpStrength		"0.1"
+	$Glossiness			"0.1"
+	
+	$phong 1
+	$halflambert 1
+	$phongboost	".075"
+	$nodecal 1
+	
+	$RaytraceSphere		0
+	$SphereTexkillCombo	0
+}

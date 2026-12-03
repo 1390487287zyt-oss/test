@@ -1,0 +1,15 @@
+"VertexLitGeneric"
+{
+	$basetexture	"models/tfa_cso2/w/w_rif_sg552/w_sg552"
+	$bumpmap "models/tfa_cso2/w/w_rif_sg552/w_sg552_normal"
+
+	$phong "1"
+	$phongboost "12"
+	$phongexponent "16"
+	$phongfresnelranges "[0.25 0.5 1.0]"
+
+	$envmap "env_cubemap"
+	$envmaptint "[0.3 0.3 0.3]"
+	$normalmapalphaenvmapmask "1"
+	$envmapfresnel "0.4"
+}

@@ -1,0 +1,16 @@
+"VertexLitGeneric"
+{
+	$basetexture	"models\tfa_cso2/v/hegrenade_heart\v_hegrenade_heart"
+	$bumpmap "models\tfa_cso2/v/hegrenade_heart\v_hegrenade_heart_normal"
+
+	$phong "1"
+	$phongboost "32"
+	$phongexponent "12"
+	$phongfresnelranges "[0.1 0.35 1.0]"
+
+	$envmap "env_cubemap"
+	$envmaptint "[0.1 0.1 0.1]"
+	$normalmapalphaenvmapmask "1"
+	$envmapfresnel "0.4"
+}
+

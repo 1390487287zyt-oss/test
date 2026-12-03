@@ -1,0 +1,24 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\otto\textures\otto_001"
+	
+	"$ambientocclusion" 1
+
+
+
+
+
+	"$model" 1
+
+
+
+
+	"$phong" "1"
+	"$phongboost"	"2" 
+	"$phongalbedotint" "1"
+	"$phongexponent" "20"
+	"$phongtint" "[.2 .2 .3]"
+
+
+	$phongfresnelranges	"[0.05 0.5 1]"
+}

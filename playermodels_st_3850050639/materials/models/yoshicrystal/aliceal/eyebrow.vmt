@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/YoshiCrystal/aliceal/eyebrowdif"
+	"$bumpmap" "models/YoshiCrystal/aliceal/eyebrownrm"
+}

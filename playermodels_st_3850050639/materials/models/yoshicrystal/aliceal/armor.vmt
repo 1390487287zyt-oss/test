@@ -1,0 +1,16 @@
+VertexLitGeneric
+{
+	$basetexture "models/yoshicrystal/aliceal/armor"
+	$bumpmap "models/yoshicrystal/aliceal/armornrm"
+	$surfaceprop Armorflesh
+
+	"$phong" "1"
+	"$phongboost"	"24"
+	"$phongalbedotint" "1"
+	"$phongexponenttexture" "models/yoshicrystal/aliceal/exp"
+	"$phongfresnelranges"	"[0 0 1]"
+
+	"$rimlight"               "1"
+	"$rimlightexponent"       "3"
+	"$rimlightboost"          "4"
+}

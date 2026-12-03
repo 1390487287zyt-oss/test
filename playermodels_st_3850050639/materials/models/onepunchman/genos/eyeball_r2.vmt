@@ -1,0 +1,10 @@
+"eyes"
+{
+	"$basetexture" "models\yourtoast4\onepunchman\genos\eye_c22"
+	"$iris" "models\yourtoast4\onepunchman\genos\eye_c22"
+
+	"clamps" "1"
+	"clampt" "1"
+ 
+}
+

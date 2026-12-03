@@ -1,0 +1,10 @@
+VertexLitGeneric
+{
+	$basetexture "models\k3\felt\tx_felt_00_face_base"
+	$surfaceprop flesh
+	"$lightwarptexture" "models\k3\felt\lw_felt_pm_face"
+	"$halflambert" "1"
+	"$AmbientOcclusion" "0"
+	"$nocull" "1"
+	"$color2" "[1.000 1.000 1.000]"
+}

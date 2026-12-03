@@ -1,0 +1,13 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "sazuma/isaac/base_1"
+"$lightwarptexture"     "sazuma\isaac\toon"
+    "$bumpmap" "dev/dev_normal"
+    "$nodecal" 1
+    "$phong" "1"
+    "$phongboost"    ".02"
+    "$phongalbedotint" "1"
+    "$phongfresnelranges"    "[.1 .1 .1]"
+    "$PhongExponent" "1.0"
+    "$halflambert" "1"
+}

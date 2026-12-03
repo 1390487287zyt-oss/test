@@ -1,0 +1,29 @@
+"VertexLitGeneric"
+{
+
+		 $baseTexture "models/tfa_cso2/w/Hero/w_coin/pig_weapon_01"
+		 $bumpmap "models/tfa_cso2/w/Hero/w_coin/pig_weapon_01_normal"
+	$normalmapalphaenvmapmask 1
+	$bumpscale "1"
+	$specularmask "255"
+		$diffusecontrast  0.25
+
+//========================================반사 환경맵 관련===================================
+	$envmap "env_cubemap"
+	$phongfresnelranges "[0.15 0.5 1.0]"
+	$envmaptint "[ 0.08 0.08 0.08 ]"
+		$envmapfresnel "0.5"
+
+
+
+// -- From here down is new stuff which will only be applied if $phong is set to 1 --
+	$phong	 "1"
+	$phongexponent 	"2"		// 반사율(반사 밀도) exponenttexture사용시 비활성화
+	$phongtint "[1 1 1]"			   // 퐁효과에 더해질 (R,G,B)값
+		$phongboost  0.1
+//	$phongfresnelranges	"[0.36 0.36 0.36]"
+
+//=================림라이트(스폿라이트와 상관없이 지속적으로 표시되는 림라이트)==============
+		
+$usegeneralattr 1
+}

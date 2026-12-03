@@ -1,0 +1,22 @@
+"VertexLitGeneric"
+//VertexLitGeneric
+{
+	$basetexture	"models\tfa_cso2/v/snip_sg550\v_sg550_sight"
+	$nocull "1"
+	$additive "1"
+	$translucent	"1"
+	$model "1"
+	$emissiveblendenabled 0
+	   	$emissiveblendbasetexture "models\tfa_cso2/v/snip_sg550\v_sg550_sight"
+	$emissiveblendstength 30
+	$selfillum	1
+	
+		   
+	Proxies
+	{
+		cso2_blink
+		{
+		}
+	}
+	$usecharacterfog	1
+}

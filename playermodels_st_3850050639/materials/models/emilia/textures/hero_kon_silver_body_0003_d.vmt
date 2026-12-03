@@ -1,0 +1,31 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\emilia\textures\hero_kon_silver_body_0003_d"
+
+	"$bumpmap" "models\emilia\textures\n"
+	
+	"$lightwarptexture" "models\emilia\textures\lightwarpshader"
+
+
+	"$ambientocclusion" 1
+
+	"$model" 1
+
+	"$phong" "1"
+	"$phongboost"	"2" 
+	"$phongalbedotint" "1"
+	"$phongexponent" "20"
+	"$phongtint" "[.2 .2 .3]"
+
+	$phongfresnelranges	"[0.05 0.5 1]"
+
+	///"$lightwarptexture" "models\emilia\textures\lightwarpshader"
+
+                   $emissiveblendenabled    1 
+ 	   $emissiveblendtexture    "models\emilia\textures/White" 
+ 	   $emissiveblendbasetexture    "models\emilia\textures/hero_kon_silver_body_0003_d"
+ 	   $emissiveblendtint    "[1 1 1]" 
+ 	   $emissiveblendstrength    ".075" 
+ 	   $emissiveblendscrollvector    "[0 0 0]" 
+
+}

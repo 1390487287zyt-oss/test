@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/death_note/l/T_ch_ci_cinematicLawliet01_body_1stColor"
+	"$lightwarptexture" "models/death_note/l/lightwarpshader"
+}

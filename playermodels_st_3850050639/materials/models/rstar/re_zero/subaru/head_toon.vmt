@@ -1,0 +1,17 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "model\rstar\Re_Zero\Subaru\head"
+	
+		"$nocull" "1"
+			"$halflambert" "1"
+	
+	"$ambientocclusion" "0"
+	"$nodecal" "1"
+	"$lightwarptexture" "shared\cartoon_shader"
+
+                "$phong" "1"
+                "$phongboost" "0.7"
+                "$phongexponent" "5"
+	"$phongexponenttexture" "shared\phong_exp"
+                "$phongfresnelranges"	"[0 0.5 1]"
+}

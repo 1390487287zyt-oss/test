@@ -1,0 +1,10 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models\yourtoast4\onepunchman\genos\face_parts_c"
+	"$lightwarptexture" "models\yourtoast4\onepunchman\genos\warp"
+	"$phong" "1"
+	"$phongboost"	".5"
+	"$phongexponent" ".1"
+	"$phongfresnelranges"	"[1 .1 .1]"
+}
+

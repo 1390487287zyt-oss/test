@@ -1,0 +1,20 @@
+"VertexLitGeneric"
+{
+	$basetexture	"models\tfa_cso2/v/rif_dr200/v_dr200"
+	$color2 "[0.2 0.2 0.2]"
+	$blendtintbybasealpha "1"
+	$bumpmap "models\tfa_cso2/v/rif_dr200/v_dr200_normal"
+	$phongexponenttexture "models\tfa_cso2/v/rif_dr200/v_dr200_exp"
+	
+	$phong "1"
+	$phongboost "4"
+	$phongfresnelranges "[0.4 0.75 1.00]"
+	$phongalbedotint "1"
+	
+	$envmap "env_cubemap"
+	$normalmapalphaenvmapmask "1"
+	$envmapfresnel "1"
+	$envmaptint "[0.03 0.03 0.04]"
+	
+	$nocull "1"
+}

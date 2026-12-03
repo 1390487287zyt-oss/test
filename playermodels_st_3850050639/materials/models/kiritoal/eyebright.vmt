@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/player/kiritoal/EyeBright"
+	"$translucent" 1
+}

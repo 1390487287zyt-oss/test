@@ -1,0 +1,11 @@
+VertexLitGeneric
+{
+	$basetexture "models\kapuyas\made_in_abyss\reg\RegShorts"
+	$bumpmap "dev/bump_normal"
+	$lightwarptexture "models\kapuyas\made_in_abyss\reg\kap_ani_lightwarp25"
+	$phong 1
+	$phongboost	".075"
+	
+	$alphatest 1
+	$alphatestreference 0.75
+}

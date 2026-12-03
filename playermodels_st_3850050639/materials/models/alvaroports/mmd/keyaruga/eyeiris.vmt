@@ -1,0 +1,12 @@
+"VertexLitGeneric"
+{
+	"$basetexture"			 "models/alvaroports/MMD/Keyaruga/EyeIris"
+	"$bumpmap" 				 "dev/flat_normal"
+	"$lightwarptexture" 	 "models/alvaroports/shared/lightwarp/skinwarp"
+
+	"$alphatest" "1"
+	"$allowAlphaToCoverage" "1"
+	"$halflambert" "1"
+	"$nodecal" "1"
+	"$nocull" "1"
+}

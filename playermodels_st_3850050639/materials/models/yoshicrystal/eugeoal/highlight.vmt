@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/YoshiCrystal/aliceal/highlight"
+	"$translucent" 1
+}

@@ -1,0 +1,13 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "dro/models/player/characters10/char2/usami/hoho"
+	"$translucent" 1
+	//"$bumpmap" "dro/models/player/characters10/char2/usami/normal"
+
+	"$lightwarptexture" "dro/models/player/shared/shaders/toon"
+	"$phong" "1"
+	"$phongboost"	"0"
+	"$phongalbedotint" "1"
+	"$phongexponenttexture" "dro/models/player/shared/shaders/phong_exp"
+	"$phongfresnelranges"	"[1 .1 .1]"
+}

@@ -1,0 +1,18 @@
+"VertexLitGeneric"
+{
+	$basetexture	"models\tfa_cso2/v/rif_m4a1_gold\v_m4a1_gold"
+	$color2 "[0.8 0.8 0.8]"
+	$bumpmap "models\tfa_cso2/v/rif_m4a1_gold\v_m4a1_gold_normal"
+	$phongexponenttexture 	"models\tfa_cso2/v/g"
+
+	$phong "1"
+	$phongboost "64"
+	$phongexponent "4"
+	$phongfresnelranges "[0.75 0.9 1.0]"
+	$phongalbedotint "1"
+
+	$envmap "env_cubemap"
+	$envmaptint "[2 1.5 0.3]"
+	$normalmapalphaenvmapmask "1"
+	$envmapfresnel "1"
+}

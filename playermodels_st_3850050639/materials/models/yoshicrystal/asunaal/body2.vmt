@@ -1,0 +1,13 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/YoshiCrystal/asunaal/body2"
+	"$bumpmap" "models/YoshiCrystal/asunaal/body2_nm"
+	"$phong" "1"
+	"$phongboost"	"69"
+	"$phongalbedotint" "1"
+	"$phongfresnelranges"	"[1 1 1]"
+
+	"$rimlight"               "1"
+	"$rimlightexponent"       "3"
+	"$rimlightboost"          "4"
+}

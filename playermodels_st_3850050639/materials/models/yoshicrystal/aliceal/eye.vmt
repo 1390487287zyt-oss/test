@@ -1,0 +1,9 @@
+VertexLitGeneric
+{
+	$basetexture "models/yoshicrystal/aliceal/eyedif"
+	$bumpmap "models/yoshicrystal/aliceal/eyenrm"
+
+	$phong 1
+	$phongfresnelranges "[0.5 0.75 1]"
+	$phongexponent 5
+}

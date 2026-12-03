@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/death_note/light_yagami/Face"
+	"$lightwarptexture" "models/death_note/light_yagami/lightwarpshader"
+}

@@ -1,0 +1,6 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "johnsmith_materials/t2"
+	"$nocull" 1
+	"$nodecal" 1
+}

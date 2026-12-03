@@ -1,0 +1,17 @@
+"VertexLitGeneric"
+{
+	$basetexture	"models/tfa_cso2/w/w_partygrenade/w_valentinegrenade"
+	$bumpmap	  "models/tfa_cso2/w/w_partygrenade/w_valentinegrenade_normal"
+	$phongexponenttexture "models\tfa_cso2/v/g"
+
+	$phong "1"
+	$phongboost "24"
+	$phongexponent "12"
+	$phongfresnelranges "[0.5 0.75 1.0]"
+	$phongalbedotint "1"
+
+	$envmap "env_cubemap"
+	$envmaptint "[0.3 0.25 0.2]"
+	$normalmapalphaenvmapmask "1"
+	$envmapfresnel "0.4"
+}

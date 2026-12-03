@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/YoshiCrystal/eugeoal/eye"
+	"$bumpmap" "models/YoshiCrystal/eugeoal/eyeno"
+}

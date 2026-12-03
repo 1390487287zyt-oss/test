@@ -1,0 +1,11 @@
+VertexLitGeneric
+{
+	$basetexture "models\k3\aqua\aqua_body_base"
+	$surfaceprop flesh
+	"$lightwarptexture" "models\k3\aqua\anime_face_lightwarp"
+	"$halflambert" "1"
+	"$AmbientOcclusion" "0"
+	"$nocull" "1"
+	"$translucent" "1"
+	"$color2" "[1.997 1.997 1.997]"
+}

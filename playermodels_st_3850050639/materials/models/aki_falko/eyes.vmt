@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/aki_falko/eyes"
+	"$lightwarptexture" "models/aki_falko/lightwarpshader"
+}

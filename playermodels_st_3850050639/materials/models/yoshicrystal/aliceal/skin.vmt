@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/YoshiCrystal/aliceal/skin"
+	"$bumpmap" "models/YoshiCrystal/aliceal/skinnrm"
+}

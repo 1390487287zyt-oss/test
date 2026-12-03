@@ -1,0 +1,6 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/player/bondrewd/bondrewd"
+	"$lightwarptexture" "models/player/bondrewd/lightwarpshader"
+	"$nocull" 1
+}

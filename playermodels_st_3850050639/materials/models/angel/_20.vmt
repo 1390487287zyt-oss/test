@@ -1,0 +1,10 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/angel/_20"
+	"$bumpmap" "models/angel/hair1_n"
+    "$lightwarptexture" "models/angel/base"
+    "$alphatestreference" .3
+	"$alphatest" 1
+	"$nocull" 1
+	"$nodecal" 1
+}

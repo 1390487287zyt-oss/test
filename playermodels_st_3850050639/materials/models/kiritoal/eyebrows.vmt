@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/player/kiritoal/eyebrow"
+	"$normalmap" "models/player/kiritoal/eyebrows_nrm"
+}
