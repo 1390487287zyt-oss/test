@@ -1,0 +1,11 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\Fozer\HM2\Textures\pants_bear_polevoi_dif_2"
+	"$bumpmap" "models\Fozer\HM2\Textures\pants_bear_polevoi_n"
+
+	"$phong" "1"
+	"$phongexponenttexture" "models\Fozer\HM2\Textures\pants_bear_polevoi_g"
+//	"$phongalbedotint" "1"
+	"$phongboost" "1"
+	"$phongfresnelranges"	"[.3 .3 .3]"
+}

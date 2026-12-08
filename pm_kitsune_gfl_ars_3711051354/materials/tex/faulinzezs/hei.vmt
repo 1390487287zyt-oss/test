@@ -1,0 +1,13 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "tex/faulinzezs/hei"
+	$bumpmap "dev/dev_normal"
+	$lightwarptexture "tex/faulinzezs/toon_skin"
+	$phong 1
+	$phongboost .02
+	$phongfresnelranges 1 .1 .1
+	"$halflambert" 1
+	"$nocull" 0
+	//$model "1"
+	//$nodecal "1"
+}

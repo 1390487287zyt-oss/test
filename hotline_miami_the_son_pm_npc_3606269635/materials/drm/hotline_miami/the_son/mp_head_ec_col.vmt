@@ -1,0 +1,26 @@
+"vertexlitgeneric"
+{
+	"$basetexture" "drm\hotline_miami\the_son\mp_head_ec_col"
+	"$bumpmap" "drm\hotline_miami\the_son\mp_head_nml"
+        "$lightwarptexture" 	"drm\hotline_miami\the_son\Base_M_caucasian_wrp"
+	"$model" "1"
+	"$phong" "1"
+	"$phongexponent" "5"
+	"$phongboost"	"1"
+	"$phongfresnelranges"	"[.5 3 48]"
+
+	"$blendtintbybasealpha" "1" // alpha channel of $basetexture: color mask.
+ 	"$blendtintcoloroverbase" "0" // blend mode. anything =/= 0 is ugly!
+	
+	// --- Test values. Comment the PlayerColor proxy to use one of these.
+	// "$color2" "{0 0 0}" // Black
+	// "$color2" "{255 0 0}" // Blue (default)
+	// "$color2" "{59 121 160}" // Blue (TF2)
+	// "$color2" "{180 52 41}" // Red (TF2)
+	// "$color2" "{100 72 58}" // Brown
+	// "$color2" "{140 208 112}" // Green
+	// "$color2" "{248 166 202}" // Pink
+	// "$color2" "{160 100 140}" // Purple
+	// "$color2" "{242 168 96}" // Yellow (gold-ish)
+
+}

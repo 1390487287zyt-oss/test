@@ -1,0 +1,17 @@
+vertexlitgeneric
+{
+include "materials/models/survivors/survivors_it_shared.vmt"
+insert
+	{
+	$basetexture 				"models\survivors\payday3\weapons\ovk\bat_blood_df"
+	$bumpmap 					"models\survivors\payday3\weapons\ovk\bat_nm"
+
+	$phong 1
+	$phongboost 1.7
+	$phongexponent 15
+	$phongtint "[1 1 1]"
+	$phongfresnelranges "[.4 .8 10]"
+	$ambientocclusion 1
+	
+	$basemapalphaphongmask 1
+}

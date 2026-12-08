@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/Lui/Calibre/Legs"
+	"$bumpmap" "models/Lui/Calibre/Legs_n"
+}

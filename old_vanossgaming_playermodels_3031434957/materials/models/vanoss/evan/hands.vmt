@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/Vanoss/Evan/Hands"
+	"$bumpmap" "models/Vanoss/Evan/Hands_n"
+}

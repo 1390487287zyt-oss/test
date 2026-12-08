@@ -1,0 +1,13 @@
+	"VertexLitGeneric"
+{
+	"$basetexture" "drm\hotline_miami\the_son\fed_army_head_a_col"
+	"$bumpmap" "drm\hotline_miami\the_son\mp_head_nml"
+        "$lightwarptexture" 	"drm\hotline_miami\the_son\Base_M_caucasian_wrp"
+	"$model" "1"
+	"$phong" "1"
+	"$phongexponent" "5"
+	"$phongboost"	"1"
+	"$phongfresnelranges"	"[.5 3 48]"
+	"$blendtintbybasealpha" "1" // alpha channel of $basetexture: color mask.
+ 	"$blendtintcoloroverbase" "0" // blend mode. anything =/= 0 is ugly!
+}

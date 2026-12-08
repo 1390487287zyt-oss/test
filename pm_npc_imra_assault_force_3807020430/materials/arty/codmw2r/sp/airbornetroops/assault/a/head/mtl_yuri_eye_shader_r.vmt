@@ -1,0 +1,27 @@
+"EyeRefract"
+{
+	"$Iris" 				"Arty\Codmw2r\SP\AirborneTroops\Assault\a\head/mtl_yuri_eyes_shader"
+	"$AmbientOcclTexture" 	"Arty\Codmw2r\SP\AirborneTroops\Assault\a\head/mechanic_eye_ao"
+	"$Envmap" 				"Arty\Codmw2r\SP\AirborneTroops\Assault\a\head/eye-reflection-cubemap-"
+	"$CorneaTexture" 		"Arty\Codmw2r\SP\AirborneTroops\Assault\a\head/eyes_cornea"
+	"$LightWarpTexture" 	"Arty\Codmw2r\SP\AirborneTroops\Assault\a\head/eye_lightwarp"
+
+	"$Irisframe" 			"3"
+
+"$AmbientOcclColor" 	"[0.4 0.3 0.27]"
+"$Dilation" 			"0.7"
+"$Glossiness" 			"0.75"
+"$ParallaxStrength" 	"0.25"
+"$CorneaBumpStrength" 	"0.25"
+"$HalfLambert" 			"1"
+"$NoDecal" 				"1"
+"$AmbientOcclusion" 	"0.5"
+
+"$EyeballRadius" 		"0.605"
+"$RaytraceSphere" 		"0"
+"$SphereTexkillCombo" 	"0"
+
+"$CloakPassEnabled"	"1" 	//< For SFM and TF2
+//"$CloakColorTint"	"[0.4 0.5 1]" // BLU
+//"$CloakColorTint"	"[1 0.5 0.4]" // RED
+}

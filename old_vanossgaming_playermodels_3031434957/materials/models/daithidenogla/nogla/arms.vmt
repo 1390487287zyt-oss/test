@@ -1,0 +1,14 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/DaithiDeNogla/Nogla/Arms"
+	"$bumpmap" "models/DaithiDeNogla/Nogla/Arms_n"
+                "$phong" "0"
+	"$phongexponent" "5"
+	"$phongboost" "3"	
+	"$phongfresnelranges"	"[.1 0.2 1]"
+	"$halflambert" "1"
+	"$nocull" 1
+	"$blendtintbybasealpha" 1
+}
+
+

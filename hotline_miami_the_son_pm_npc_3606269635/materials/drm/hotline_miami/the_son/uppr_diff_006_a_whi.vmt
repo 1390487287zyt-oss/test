@@ -1,0 +1,12 @@
+VertexLitGeneric
+{
+	$basetexture "drm\hotline_miami\the_son\Uppr_diff_006_a_whi"
+	$bumpmap "drm\hotline_miami\the_son\Uppr_diff_006_a_whi_n"
+
+	$lightwarptexture "drm\hotline_miami\the_son\shared\toon_all"
+
+	$phong 1
+	$phongfresnelranges "[0.5 0.75 1]"
+	$phongexponent 5
+
+}

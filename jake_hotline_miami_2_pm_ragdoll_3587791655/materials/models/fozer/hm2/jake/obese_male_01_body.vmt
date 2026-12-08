@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\Fozer\HM2\Textures\Body.vtf"
+	"$model" 1
+}

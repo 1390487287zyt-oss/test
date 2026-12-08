@@ -1,0 +1,13 @@
+"VertexlitGeneric"
+{
+	"$basetexture" 				"models\gonzo\miamimandalorian\t_hero_boba_fett_hands_c"
+	"$bumpmap" 					"models\gonzo\miamimandalorian\t_hero_boba_fett_hands_n"
+	$color2						"[0.85 0.85 0.85]"
+	
+	"$phongexponenttexture"	"models\gonzo\miamimandalorian\white3"
+	"$phongexponent" "6"
+	"$phongalbedotint" 1
+	"$phong" "1"
+	"$phongboost"	"0.1"
+	"$phongfresnelranges"	"[5 7 8]"
+}

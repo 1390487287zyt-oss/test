@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/VORON/MGS3/OCELOT/teeth"
+"$lightwarptexture" "models/VORON/MGS3/OCELOT/toon"
+}

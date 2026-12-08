@@ -1,0 +1,15 @@
+"VertexLitGeneric"
+{
+	$basetexture		"models/player/tr_sonya/tr_sonya"
+	$bumpmap			"models/player/tr_sonya/tr_sonya_normal"
+
+	$phong "1"
+	$phongboost "8"
+	$phongexponent "3"
+	$phongfresnelranges "[0.04 0.1 1.0]"
+
+	$alphatest "1"
+	$alphatestreference "0.75"
+
+	$nocull "1"
+}

@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models\H2O\delirious\shoe"
+	"$bumpmap" "models\H2O\delirious\shoe_n"
+}

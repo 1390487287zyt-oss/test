@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models\Lui\Calibre\arms_full"
+	"$bumpmap" "models\Lui\Calibre\arms_full_n"
+}

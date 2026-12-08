@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	// Original shader: VertexLitTexture
+	"$basetexture" "models/Humans/Male/Group03/brother_war_sheet"
+	"$bumpmap"  "models/Humans/Male/Group03/brother_war_sheet_normal"
+	"$halflambert" "1"
+	"$nodecal" "1"
+}

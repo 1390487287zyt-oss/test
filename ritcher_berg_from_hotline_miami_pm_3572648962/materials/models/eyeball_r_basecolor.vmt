@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "eyeball_r_baseColor"
+	"$normalmap" "eyeball_r_baseColor_n"
+}

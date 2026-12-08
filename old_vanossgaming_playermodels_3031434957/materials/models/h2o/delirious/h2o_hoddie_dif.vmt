@@ -1,0 +1,11 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\H2O\delirious\H2O_Hoddie_dif"
+	"$bumpmap" "models\H2O\delirious\H2O_Hoddie_nm"
+	"$halflambert" "1"
+	"$rimlight" "1"
+	"$rimlightexponent" "150"
+	"$rimlightboost" "0.15"
+	"$detailscale" 1
+
+}

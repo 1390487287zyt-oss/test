@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models\humans\male\group03\blue_copia"
+	"$normalmap" "models\humans\male\group03\blue_copia_n"
+}

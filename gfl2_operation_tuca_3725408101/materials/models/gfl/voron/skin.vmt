@@ -1,0 +1,6 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models\gfl\voron\skin"
+	"$nocull" 1
+"$lightwarptexture" "models\gfl\voron\toon"
+}

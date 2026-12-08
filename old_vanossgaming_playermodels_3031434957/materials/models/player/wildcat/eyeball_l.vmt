@@ -1,0 +1,6 @@
+"eyes"
+{
+	"$basetexture" "models/player/wildcat/eyeball_l"
+	"$iris" "models/player/wildcat/pupil_l"
+	"$halflambert" 1
+}

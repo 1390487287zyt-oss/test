@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\Fozer\HM2\Textures\clothes"
+	"$model" 1
+	"$color2" "{150 150 150}"
+}

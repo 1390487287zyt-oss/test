@@ -1,0 +1,12 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "Models/Terroriser/Brian/Head"
+	"$bumpmap" "Models/Terroriser/Brian/Head_n"
+                "$phong" "0"
+	"$phongexponent" "5"
+	"$phongboost" "3"	
+	"$phongfresnelranges"	"[.1 0.2 1]"
+	"$halflambert" "1"
+	"$nocull" 1
+	"$blendtintbybasealpha" 1
+}

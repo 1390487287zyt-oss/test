@@ -1,0 +1,9 @@
+"VertexlitGeneric"
+{
+$basetexture "models/AlanWake/AlanWake/legs_d"
+$bumpmap "models/AlanWake/AlanWake/legs_n"
+$halflambert "1"	
+$phongexponent "3"
+$phongfresnelranges	"[1 8 13]"
+$phong 1
+}

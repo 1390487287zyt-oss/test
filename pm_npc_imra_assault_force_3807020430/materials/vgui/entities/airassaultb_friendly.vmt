@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+	"$basetexture" "vgui/entities/airassaultb_friendly"
+	"$vertexalpha" 1
+	"$vertexcolor" 1
+}

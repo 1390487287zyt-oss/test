@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "eric_facemap"
+	"$normalmap" "eric_facemap_n"
+}

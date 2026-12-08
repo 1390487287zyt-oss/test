@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "mask_straps"
+	"$normalmap" "mask_straps_nrm"
+}

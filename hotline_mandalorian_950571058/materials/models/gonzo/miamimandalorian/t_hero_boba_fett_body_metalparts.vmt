@@ -1,0 +1,17 @@
+"VertexlitGeneric"
+{
+	"$basetexture" 				"models\gonzo\miamimandalorian\t_hero_boba_fett_body_c"
+	"$bumpmap" 					"models\gonzo\miamimandalorian\t_hero_boba_fett_body_n"
+
+	"$envmap" "env_cubemap"
+	"$basealphaenvmapmask"	"1"
+	"$envmaptint"	"[0.1 .1 .1]"
+	"$envmapfresnel"	"0.5"
+	
+	"$phongexponenttexture"	"models\gonzo\miamimandalorian\white3"
+	"$phongexponent" "16"
+	"$phongalbedotint" 1
+	"$phong" "1"
+	"$phongboost"	"0.55"
+	"$phongfresnelranges"	"[5 7 8]"
+}

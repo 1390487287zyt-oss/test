@@ -1,0 +1,6 @@
+"eyes"
+{
+	"$basetexture" "models\Fozer\HM2\Textures\obese_male_01_eye"
+	"$iris" "models\Fozer\HM2\Textures\obese_male_01_iris"
+	"$halflambert" 1
+}

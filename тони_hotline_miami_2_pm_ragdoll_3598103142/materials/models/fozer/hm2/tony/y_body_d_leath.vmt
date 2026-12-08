@@ -1,0 +1,13 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models\Fozer\HM2\Textures\y_body_d"
+	"$bumpmap" "models\Fozer\HM2\Textures\y_body_n"
+	"$phong" 1
+	"$phongexponent" 	10
+	"$phongboost" 		2
+    "$phongfresnelranges"               "[0.1 0.1 0.1]"
+	"$phongexponenttexture" "models\Fozer\HM2\Textures\y_body_spec"
+	
+	"$AmbientOcclusion" 1
+	"$AmbientOcclTexture" "models\Fozer\HM2\Textures\y_body_ao"
+}

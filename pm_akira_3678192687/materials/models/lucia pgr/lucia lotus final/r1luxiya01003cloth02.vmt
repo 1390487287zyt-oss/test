@@ -1,0 +1,18 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/Lucia PGR/Lucia Lotus Modified/R1Luxiya01002Body01"
+	"$normalmapalphaphongmask"	"1"
+	"$phong" "1"
+	"$phongboost"	"10"
+	"$phongalbedotint" "1"
+	"$phongexponenttexture" "models/Lucia PGR/phong_exp"
+	"$phongfresnelranges"	"[.01 .01 2]"
+
+	"$lightwarptexture" "models/Lucia PGR/cartoon_shader"
+"$normalmap" "models/Lucia PGR/Lucia Lotus Modified/np"
+
+
+	"$halflambert" "1"	
+	"$AmbientOcclusion" "0"
+$nocull 1
+}

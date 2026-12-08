@@ -1,0 +1,11 @@
+"VertexlitGeneric"
+{
+	"$basetexture" models\Fozer\HM2\Textures\top_boss_glukhar_d"
+	"$bumpmap" models\Fozer\HM2\Textures\top_boss_glukhar_n"
+
+	"$phong" "1"
+	"$phongexponenttexture" models\Fozer\HM2\Textures\top_boss_glukhar_g"
+//    "$phongalbedotint" "1"
+    "$phongboost" "1"
+    "$phongfresnelranges"    "[.3 .3 .3]"
+}
