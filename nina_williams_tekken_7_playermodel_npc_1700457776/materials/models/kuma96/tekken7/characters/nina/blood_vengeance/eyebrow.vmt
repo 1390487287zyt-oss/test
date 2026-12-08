@@ -1,0 +1,8 @@
+"VertexlitGeneric"
+{
+	$basetexture "models/kuma96/tekken7/characters/nina/shared/eyebrow_d"
+	$color2 "[.8 .8 .8]"
+	
+	$alphatest 1
+	$allowalphatocoverage 1
+}

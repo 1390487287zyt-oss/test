@@ -1,0 +1,15 @@
+"EyeRefract"
+{
+	$iris "models/kuma96/tekken7/characters/nina/shared/eye-diffuse"
+	$corneatexture "models/kuma96/tekken7/characters/common/eye-cornea"
+	$ambientoccltexture "engine/eyeball_l_ambient"
+	$envmap "engine/eye-reflection-cubemap-"
+	
+	$eyeballradius 0.662169
+	$corneabumpstrength 0.5
+	$glossiness 1.0
+	
+	$halflambert 1
+	$nodecal 1
+	$spheretexkillcombo 0
+}

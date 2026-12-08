@@ -1,0 +1,10 @@
+"VertexlitGeneric"
+{
+	$basetexture "models/kuma96/tekken7/characters/nina/shared/skin_face_d"
+	$bumpmap "models/kuma96/tekken7/characters/nina/shared/skin_face_n"
+	
+	$phong 1
+	$phongexponenttexture "models/kuma96/tekken7/characters/nina/shared/skin_face_e"
+	$phongboost 14
+	$phongfresnelranges "[.1 .23 .945]"
+}

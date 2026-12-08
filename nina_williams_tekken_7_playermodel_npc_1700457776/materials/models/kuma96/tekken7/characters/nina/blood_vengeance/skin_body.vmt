@@ -1,0 +1,10 @@
+"VertexlitGeneric"
+{
+	$basetexture "models/kuma96/tekken7/characters/common/female_body_d"
+	$bumpmap "models/kuma96/tekken7/characters/common/female_body_n"
+	
+	$phong 1
+	$phongexponent 15
+	$phongboost 2
+	$phongfresnelranges "[.1 .23 .945]"
+}

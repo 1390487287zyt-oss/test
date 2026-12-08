@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	$basetexture "models/kuma96/tekken7/characters/nina/shared/eye_shadow_d"
+	$translucent 1
+}

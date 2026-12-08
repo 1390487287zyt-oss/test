@@ -1,0 +1,19 @@
+"VertexlitGeneric"
+{
+	$basetexture "models/kuma96/tekken7/characters/nina/blood_vengeance/blood_jacket_c3_d"
+	$bumpmap "models/kuma96/tekken7/characters/nina/blood_vengeance/blood_jacket_n"
+	
+	$envmap env_cubemap
+	$normalmapalphaenvmapmask 1
+	$envmaptint "[.03 .03 .03]"
+	
+	$phong 1
+	$phongexponenttexture "models/kuma96/tekken7/characters/nina/blood_vengeance/blood_jacket_e"
+	$phongboost 750
+	$phongfresnelranges "[.1 .23 .945]"
+	$phongalbedotint 1
+	
+	$rimlight 1
+	$rimlightexponent 7.5
+	$rimlightboost 7.5
+}

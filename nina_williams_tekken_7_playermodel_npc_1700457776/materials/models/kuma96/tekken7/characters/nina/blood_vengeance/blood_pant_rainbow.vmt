@@ -1,0 +1,48 @@
+"VertexlitGeneric"
+{
+	$basetexture "models/kuma96/tekken7/characters/nina/blood_vengeance/blood_pant_d"
+	$bumpmap "models/kuma96/tekken7/characters/nina/blood_vengeance/blood_pant_n"
+	
+	$envmap env_cubemap
+	$normalmapalphaenvmapmask 1
+	$envmaptint "[.03 .03 .03]"
+	
+	$phong 1
+	$phongexponenttexture "models/kuma96/tekken7/characters/nina/blood_vengeance/blood_pant_e"
+	$phongboost 20
+	$phongfresnelranges "[.1 .23 .945]"
+	
+	$rimlight 1
+	$rimlightexponent 7.5
+	$rimlightboost .2
+	
+	proxies
+	{
+		sine
+		{
+			sineperiod	13
+			sinemin		0
+			sinemax		4
+			timeoffset	6.5
+			resultvar	"$color2[0]"
+		}
+		
+		sine
+		{
+			sineperiod	17
+			sinemin		0
+			sinemax		4
+			timeoffset	8.5
+			resultvar	"$color2[1]"
+		}
+		
+		sine
+		{
+			sineperiod	23
+			sinemin		0
+			sinemax		4
+			timeoffset	11.5
+			resultvar	"$color2[2]"
+		}
+	}
+}

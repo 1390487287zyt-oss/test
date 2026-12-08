@@ -1,0 +1,48 @@
+"VertexlitGeneric"
+{
+	$basetexture "models/kuma96/tekken7/characters/nina/shared/hair_d"
+	$bumpmap "models/kuma96/tekken7/characters/nina/shared/hair_n"
+	$color2 "[.9 .9 .7]"
+	
+	$alphatest 1
+	$allowalphatocoverage 1
+	
+	$phong 1
+	$phongexponent 6
+	$phongboost 4.5
+	$phongfresnelranges "[.1 .23 .945]"
+	
+	$rimlight 1
+	$rimlightexponent 10
+	$rimlightboost .2
+	
+	proxies
+	{
+		sine
+		{
+			sineperiod	13
+			sinemin		0
+			sinemax		1
+			timeoffset	0
+			resultvar	"$color2[0]"
+		}
+		
+		sine
+		{
+			sineperiod	17
+			sinemin		0
+			sinemax		1
+			timeoffset	0
+			resultvar	"$color2[1]"
+		}
+		
+		sine
+		{
+			sineperiod	23
+			sinemin		0
+			sinemax		1
+			timeoffset	0
+			resultvar	"$color2[2]"
+		}
+	}
+}

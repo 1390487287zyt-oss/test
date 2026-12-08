@@ -1,0 +1,10 @@
+"VertexlitGeneric"
+{
+	$basetexture "models/kuma96/tekken7/characters/nina/shared/eyelash_d"
+	$color2 "[.3 .3 .3]"
+	
+	$alphatest 1
+	$allowalphatocoverage 1
+	
+	$nocull 1
+}

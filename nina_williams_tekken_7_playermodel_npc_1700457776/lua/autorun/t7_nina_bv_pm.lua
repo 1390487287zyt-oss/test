@@ -1,0 +1,2 @@
+player_manager.AddValidModel("T7 Nina Blood Vengeance", "models/kuma96/tekken7/characters/nina/blood_vengeance/nina_bv_pm.mdl")
+player_manager.AddValidHands("T7 Nina Blood Vengeance", "models/kuma96/tekken7/characters/nina/blood_vengeance/c_arms_nina_bv.mdl", 0, "00000000")
