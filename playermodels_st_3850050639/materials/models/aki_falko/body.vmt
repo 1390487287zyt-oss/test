@@ -1,6 +1,0 @@
-"VertexlitGeneric"
-{
-	"$basetexture" "models/aki_falko/body"
-	"$nocull" 1
-	"$lightwarptexture" "models/aki_falko/lightwarpshader"
-}

@@ -1,8 +1,0 @@
-"VertexlitGeneric"
-{
-	"$basetexture" "sazuma/denji_shirt/base"
-	"$nocull" 1
-	"$nodecal" 1
-"$lightwarptexture" "sazuma\denji_shirt\toon"
-"$halflambert" "1"
-}

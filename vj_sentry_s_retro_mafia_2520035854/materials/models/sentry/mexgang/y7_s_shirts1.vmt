@@ -1,0 +1,21 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/sentry/mexgang/m_shirt_d"
+	"$bumpmap" "models/sentry/mexgang/m_shirt_n"
+	//$lightwarptexture "models/sentry/mexgang/lightwarp_soft"
+	$phongexponent "1"
+
+	"$detail" "models/sentry/mexgang/clothdetail2"
+
+	"$rimlight" "1"
+	"$rimlightboost" "1"
+	"$rimmask" "1"
+
+	"$phong" "1"						
+	"$phongboost"	"0.008" 		
+	"$phongfresnelranges"	"[0.10 0.332 2]"
+	"$PhongAlbedoTint"    "1"
+					
+
+}
+

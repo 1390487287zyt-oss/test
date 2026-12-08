@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models\humangrunt\russianmafia\arms"
+	"$bumpmap" "models\humangrunt\russianmafia/arms_normal"
+}

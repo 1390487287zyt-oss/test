@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	// Original shader: VertexLitTexture
+	"$basetexture" "models\humans\male/erdim_cylmap"
+	"$bumpmap" "models\humans\male/normalmap_flat"
+	"$halflambert" 1
+}

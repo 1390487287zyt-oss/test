@@ -1,6 +1,0 @@
-"VertexlitGeneric"
-{
-	"$basetexture" "models/RHard/reinhard"
-	"$nocull" 1
-	"$lightwarptexture" "models/RHard/shader"
-}

@@ -1,0 +1,38 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/sentry/yakuzamale/m_socks_d"
+	"$bumpmap" "models/sentry/yakuzamale/m_socks_n"
+	"$PhongDisableHalfLambert" "1"
+	//"$blendTintByBaseAlpha"    "1"
+	//"$color2" "[ 0. 0. 0. ]"
+
+	"$additive" "0"
+	"$translucent" "0"
+	//"$alphatest" "1"
+	//"$alphatestreference" "0.4"
+
+	//"$ambientocclusion" "1"
+
+	//"$envmap" "models\cubemaps\cube_metal_grey"
+	//"$envmaptint" "[ 0.2 0.2 0.2 ]"
+	//"$envmapmask" "models/dmc5_yamato/yamato_blade_s"
+	"$normalmapalphaenvmapmask"  "1"
+	//"$envmapfresnel"    "1"	
+
+	//$lightwarptexture "models/sentry/yakuzashared/lightwarp_soft"
+	$phongwarptexture "models/sdt/vergilsdt_head_albm"
+	$phongexponent "1"
+
+	"$rimlight" "1"
+	"$rimlightboost" "1"
+	"$rimmask" "1"
+
+	//"$phong" "1"						
+	"$phongboost"	"9" 		
+	"$phongexponenttexture" "models/sentry/yakuzamale/m_socks_s"  ///UV88, 0.8
+	"$phongfresnelranges"	"[0.10 0.332 2]"
+	"$PhongAlbedoTint"    "1"
+					
+
+}
+

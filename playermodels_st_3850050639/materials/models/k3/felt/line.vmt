@@ -1,6 +1,0 @@
-UnlitGeneric
-{
-	// Inverted-hull outline (flipped shell baked into the SMD). Back faces must stay culled: no $nocull.
-	$basetexture "models\k3\felt\felt_outline_black"
-	$color "[0 0 0]"
-}

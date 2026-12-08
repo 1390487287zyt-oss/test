@@ -1,6 +1,0 @@
-"VertexlitGeneric"
-{
-	"$basetexture" "models/beatrice/beatrice"
-	"$nocull" 1
-	"$lightwarptexture" "models/beatrice/shader"
-}

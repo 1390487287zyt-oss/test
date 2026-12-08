@@ -1,0 +1,41 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/male/m_shirt_d"
+	"$bumpmap" "models/male/m_shirt_n"
+	"$PhongDisableHalfLambert" "1"
+	//"$blendTintByBaseAlpha"    "1"
+	//"$color2" "[ 0. 0. 0. ]"
+
+	"$additive" "0"
+	"$translucent" "0"
+	//"$alphatest" "1"
+	//"$alphatestreference" "0.4"
+
+	//"$ambientocclusion" "1"
+
+	//"$envmap" "models\cubemaps\cube_metal_grey"
+	//"$envmaptint" "[ 0.2 0.2 0.2 ]"
+	//"$envmapmask" "models/dmc5_yamato/yamato_blade_s"
+	"$normalmapalphaenvmapmask"  "1"
+	//"$envmapfresnel"    "1"	
+
+	//$lightwarptexture "models/shared/lightwarp_soft"
+	$phongwarptexture "models/shared/lightwarp_33"
+	$phongexponent "1"
+
+	"$detail" "models/shared/clothdetail12"
+	"$detailscale" "[ 10 10 ]"
+
+	"$rimlight" "1"
+	"$rimlightboost" "1"
+	"$rimmask" "1"
+
+	"$phong" "1"						
+	"$phongboost"	"0.008" 		
+	//"$phongexponenttexture" "models/male/m_suit_s"  ///UV88, 0.8
+	"$phongfresnelranges"	"[0.10 0.332 2]"
+	"$PhongAlbedoTint"    "1"
+					
+
+}
+

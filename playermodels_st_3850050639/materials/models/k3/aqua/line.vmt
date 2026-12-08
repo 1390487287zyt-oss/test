@@ -1,6 +1,0 @@
-UnlitGeneric
-{
-	// Inverted-hull outline on the c_arms (Solidify, flipped normals). Back faces must stay culled: no $nocull.
-	$basetexture "models\k3\aqua\aqua_outline_black"
-	$color "[0 0 0]"
-}

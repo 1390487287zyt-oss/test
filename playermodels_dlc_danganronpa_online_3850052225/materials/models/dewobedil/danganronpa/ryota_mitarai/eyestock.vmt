@@ -1,9 +1,0 @@
-"VertexlitGeneric"
-{
-	"$basetexture" "models/dewobedil/danganronpa/ryota_mitarai/face"
-	"$nodecal" 1
-	"$ambientocclusion" "0"
-	"$halflambert" "1"
-	"$phong" "1"
-	"$lightwarptexture" "models/dewobedil/danganronpa/ryota_mitarai/toon_head"
-}

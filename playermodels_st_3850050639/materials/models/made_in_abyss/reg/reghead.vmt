@@ -1,9 +1,0 @@
-VertexLitGeneric
-{
-	$basetexture "models\kapuyas\made_in_abyss\reg\RegHead"
-	$bumpmap "dev/bump_normal"
-	$lightwarptexture "models\kapuyas\made_in_abyss\reg\kap_ani_lightwarp25"
-	$phong 1
-	$nocull 1
-	$phongboost	".075"
-}

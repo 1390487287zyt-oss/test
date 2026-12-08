@@ -1,0 +1,32 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/sentry/mexgang/m_buttons_d"
+	"$bumpmap" "models/sentry/mexgang/m_buttons_n"
+	"$PhongDisableHalfLambert" "1"
+	//"$blendTintByBaseAlpha"    "1"
+	//"$color2" "[ 0. 0. 0. ]"
+
+	"$additive" "0"
+	"$translucent" "0"
+	//"$alphatest" "1"
+	//"$alphatestreference" "0.4"
+
+	//"$ambientocclusion" "1"
+
+	//$lightwarptexture "models/sentry/mexgang/lightwarp_soft"
+	$phongwarptexture "models/sentry/mexgang/lightwarp_flesh"
+	$phongexponent "3"
+
+	"$rimlight" "1"
+	"$rimlightboost" "1"
+	"$rimmask" "1"
+
+	"$phong" "1"						
+	"$phongboost"	"0.10" 		
+	"$phongfresnelranges"	"[0.10 0.332 2]"
+	"$PhongAlbedoTint"    "1"
+
+					
+
+}
+

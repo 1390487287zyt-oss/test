@@ -1,7 +1,0 @@
-"VertexlitGeneric"
-{
-	"$basetexture" "models/angel/_27"
-	"$bumpmap" "models/angel/_27_n"
-    "$lightwarptexture" "models/angel/base"
-	"$nodecal" 1
-}
