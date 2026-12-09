@@ -1,0 +1,9 @@
+//Arachnit's super duper cool MLG vmt config, donut steal plz. :(
+
+"VertexLitGeneric"
+{
+//Basic
+	"$BaseTexture" 			    "viper/mwii/rigs/arms/parts_wristwear_mp_watch_s_a_vm_c"
+	"$BumpMap" 				    "viper/mwii/rigs/arms/parts_wristwear_mp_watch_s_a_vm_n"
+	$color2	"[ .1 .1 .1 ]"
+}

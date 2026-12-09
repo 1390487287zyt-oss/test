@@ -1,0 +1,22 @@
+//if you don't know what a parameter does, visit:
+//https://developer.valvesoftware.com/wiki/$phong
+"VertexLitGeneric"
+{
+    "$basetexture" "viper\mwii\rigs\gloves\spetsnaz_oakley_si_tactical_touch_gloves_view_model_rgb"
+    "$bumpmap" "viper\mwii\rigs\gloves\spetsnaz_oakley_si_tactical_touch_gloves_view_model_n"
+    "$phongexponenttexture" "viper\mwii\rigs\gloves\spetsnaz_oakley_si_tactical_touch_gloves_view_model_e"
+
+    "$color2" "[0 0 0]"
+    "$blendtintbybasealpha" "1"
+
+    "$phong" "1"
+    "$phongboost" "0.15"
+    "$phongfresnelranges" "[1 0.5 0]"
+    "$phongalbedotint" "0"
+
+    //rimlight doesn't properly show in hlmv, make sure you're changing these values in game
+    "$rimlight" "1"
+    "$rimlightexponent" "100"
+    "$rimmask" "1"
+    "$rimlightboost" "1"
+}

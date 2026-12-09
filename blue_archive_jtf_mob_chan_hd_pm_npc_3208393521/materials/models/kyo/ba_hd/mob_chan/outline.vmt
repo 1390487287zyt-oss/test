@@ -1,0 +1,6 @@
+"VertexlitGeneric"
+{
+	"$baseTexture" "models\kyo\ba_hd\mob_chan\outline"
+	"$nodecal" 1
+	$translucent 1
+}

@@ -1,0 +1,25 @@
+"VertexlitGeneric"
+{
+
+//Textures
+	"$basetexture" 		"viper/mwii/rigs/arms/vm_hero_kyle_desert_watch_c"
+	"$bumpmap"	 	"viper/mwii/rigs/arms/vm_hero_kyle_desert_watch_n"
+	"$phongexponenttexture"	"viper/mwii/rigs/arms/vm_hero_kyle_desert_watch_g"
+
+//Rimlighting
+	"$rimlight"		"1"
+	"$rimlightexponent"		"25"
+	"$rimlightboost"		".5"
+
+
+//Phong
+	$phong 			"1"
+	$phongboost		"15"
+	$phongfresnelranges	"[0.22 0.856 20]"
+	$phongalbedotint		"1"
+	$basemapalphaenvmapmask	"1"
+	$envmap			"env_cubemap"
+	$envmapfresnel		"1"
+	$envmaptint		"[ .2 .2 .2 ]"
+}
+

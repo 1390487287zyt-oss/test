@@ -1,0 +1,10 @@
+//Arachnit's super duper cool MLG vmt config, donut steal plz. :(
+
+"VertexLitGeneric"
+{
+//Basic
+	"$BaseTexture" 			    "viper/mwii/rigs/arms/sp_hero_graves_pmc_arm_hair_c"
+	"$BumpMap" 				    "viper/mwii/rigs/arms/sp_hero_graves_pmc_arm_hair_n"
+	"$translucent"	"1"
+	"$nocull"	"1"
+}

@@ -1,0 +1,25 @@
+//if you don't know what a parameter does, visit:
+//https://developer.valvesoftware.com/wiki/$phong
+"VertexLitGeneric"
+{
+    "$basetexture" "models\kyo\ba_hd\mob_chan\CatStuff"
+    "$phongexponenttexture" "zeron\imas\white"
+    "$lightwarptexture" "models\kyo\ba_hd\mob_chan\bodybody_lw"
+   	"$halflambert" "1"
+
+
+    "$color2" "[.9 .9 .9]"
+    "$blendtintbybasealpha" "1"
+
+    "$phong" "1"
+    "$phongboost" "1"
+    "$phongexponent" "34"
+    "$phongalbedotint" "1"
+    "$phongfresnelranges" "[.7 .3 .1]"
+
+    //rimlight doesn't properly show in hlmv, make sure you're changing these values in game
+    "$rimlight" "1"
+    "$rimlightexponent" "100"
+    "$rimmask" "1"
+    "$rimlightboost" "5"
+}

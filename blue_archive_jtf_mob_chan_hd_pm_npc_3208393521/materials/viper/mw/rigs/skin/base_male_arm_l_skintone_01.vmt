@@ -1,0 +1,23 @@
+//if you don't know what a parameter does, visit:
+//https://developer.valvesoftware.com/wiki/$phong
+"VertexLitGeneric"
+{
+    "$basetexture" "viper\mw\rigs\skin\base_male_arm_skintone_01_rgb"
+    "$bumpmap" "viper\mw\rigs\skin\base_male_arm_skintone_01_n"
+    "$phongexponenttexture" "viper\mw\rigs\skin\base_male_arm_skintone_01_e"
+
+    //"$color2" "[0 0 0]"
+    "$blendtintbybasealpha" "1"
+    "$lightwarptexture" "viper\mw\rigs\skin\base_m_caucasian_wrp"
+
+    "$phong" "1"
+    "$phongboost" "0.1"
+    "$phongfresnelranges" "[1 0.5 0]"
+    "$phongalbedotint" "0"
+
+    //rimlight doesn't properly show in hlmv, make sure you're changing these values in game
+    "$rimlight" "1"
+    "$rimlightexponent" "100"
+    "$rimmask" "1"
+    "$rimlightboost" "1"
+}

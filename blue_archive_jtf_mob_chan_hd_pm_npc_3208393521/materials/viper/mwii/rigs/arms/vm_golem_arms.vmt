@@ -1,0 +1,8 @@
+//Arachnit's super duper cool MLG vmt config, donut steal plz. :(
+
+"VertexLitGeneric"
+{
+//Basic
+	"$BaseTexture" 			    "viper/mwii/rigs/arms/vm_golem_arms_c"
+	"$BumpMap" 				    "viper/mwii/rigs/arms/vm_golem_arms_n"
+}
